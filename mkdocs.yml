@@ -1,0 +1,50 @@
+site_name: Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+site_description: Modul pelatihan CFA, SEM-PLS standar, dan SEM-PLS higher-order construct dengan studi kasus perilaku PSN 3M Plus, lengkap dengan data dummy.
+site_author: Moch. Thoriq Assegaf Al-Ayubi
+site_url: https://thoriqalayubi12.github.io/CFA_dan_SEMPLS/
+repo_url: https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS
+repo_name: ThoriqAlayubi12/CFA_dan_SEMPLS
+copyright: "© 2026 Moch. Thoriq Assegaf Al-Ayubi · Konten CC BY 4.0 · Kode MIT"
+
+theme:
+  name: material
+  language: id
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue grey
+      toggle: {icon: material/weather-night, name: Mode gelap}
+    - scheme: slate
+      primary: blue grey
+      toggle: {icon: material/weather-sunny, name: Mode terang}
+
+nav:
+  - Pendahuluan: index.md
+  - "Bab 1. Pengantar SEM": 01-pengantar-sem.md
+  - "Bab 2. CFA dan Model Pengukuran": 02-cfa-model-pengukuran.md
+  - "Bab 3. Validitas, Reliabilitas, Model Fit": 03-validitas-reliabilitas-fit.md
+  - "Bab 4. SEM-PLS Standar": 04-sem-pls-standar.md
+  - "Bab 5. SEM-PLS HOC": 05-sem-pls-hoc.md
+  - "Bab 6. Penyajian dan Interpretasi": 06-penyajian-interpretasi.md
+  - "Bab 7. Data Dummy dan Latihan": 07-data-dummy-latihan.md
+  - Daftar Referensi: referensi.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc: {permalink: true}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.tasklist: {custom_checkbox: true}
+  - pymdownx.superfences
+
+extra_javascript:
+  - assets/js/mathjax-config.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

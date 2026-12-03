@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Bila menggunakan modul atau data ini, mohon sitasi sebagai berikut."
+title: "Modul Pelatihan CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-03
+authors:
+  - family-names: Al-Ayubi
+    given-names: Moch. Thoriq Assegaf
+license: CC-BY-4.0
+repository-code: "https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS"
+keywords:
+  - SEM-PLS
+  - PLS-SEM
+  - confirmatory factor analysis
+  - SmartPLS
+  - higher-order construct
+  - epidemiologi
+  - kesehatan masyarakat
