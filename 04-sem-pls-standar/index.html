@@ -1,0 +1,1072 @@
+
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Modul pelatihan CFA, SEM-PLS standar, dan SEM-PLS higher-order construct dengan studi kasus perilaku PSN 3M Plus, lengkap dengan data dummy.">
+      
+      
+        <meta name="author" content="Moch. Thoriq Assegaf Al-Ayubi">
+      
+      
+        <link rel="canonical" href="https://thoriqalayubi12.github.io/CFA_dan_SEMPLS/04-sem-pls-standar/">
+      
+      
+        <link rel="prev" href="../03-validitas-reliabilitas-fit/">
+      
+      
+        <link rel="next" href="../05-sem-pls-hoc/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Bab 4. SEM-PLS Standar - Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-4-tahap-tahap-analisis-sem-pls-standar" class="md-skip">
+          Lewati ke isi
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" class="md-header__button md-logo" aria-label="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 4. SEM-PLS Standar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Mode gelap"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode gelap" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Mode terang"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode terang" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cari" placeholder="Cari" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cari">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Kosongkan" aria-label="Kosongkan" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Mempersiapkan pencarian
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS" title="Ke repositori" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    ThoriqAlayubi12/CFA_dan_SEMPLS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasi" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" class="md-nav__button md-logo" aria-label="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS" title="Ke repositori" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    ThoriqAlayubi12/CFA_dan_SEMPLS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pendahuluan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-pengantar-sem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1. Pengantar SEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-cfa-model-pengukuran/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2. CFA dan Model Pengukuran
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-validitas-reliabilitas-fit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3. Validitas, Reliabilitas, Model Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4. SEM-PLS Standar
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4. SEM-PLS Standar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#41-model-penelitian-dan-hipotesis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Model penelitian dan hipotesis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#42-langkah-analisis-di-smartpls-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Langkah analisis di SmartPLS 4
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#43-bootstrapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Bootstrapping
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#44-klasifikasi-mediasi-zhao-et-al-2010-nitzl-et-al-2016" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 Klasifikasi mediasi (Zhao et al., 2010; Nitzl et al., 2016)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#45-analisis-lanjutan-opsional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 Analisis lanjutan (opsional)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#46-analisis-moderasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 Analisis moderasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-sem-pls-hoc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5. SEM-PLS HOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-penyajian-interpretasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6. Penyajian dan Interpretasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-data-dummy-latihan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7. Data Dummy dan Latihan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../referensi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daftar Referensi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#41-model-penelitian-dan-hipotesis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Model penelitian dan hipotesis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#42-langkah-analisis-di-smartpls-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Langkah analisis di SmartPLS 4
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#43-bootstrapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Bootstrapping
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#44-klasifikasi-mediasi-zhao-et-al-2010-nitzl-et-al-2016" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 Klasifikasi mediasi (Zhao et al., 2010; Nitzl et al., 2016)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#45-analisis-lanjutan-opsional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 Analisis lanjutan (opsional)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#46-analisis-moderasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 Analisis moderasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="bab-4-tahap-tahap-analisis-sem-pls-standar">Bab 4. Tahap-tahap Analisis SEM-PLS Standar<a class="headerlink" href="#bab-4-tahap-tahap-analisis-sem-pls-standar" title="Permanent link">&para;</a></h1>
+<p>Analisis SEM-PLS standar terdiri atas sepuluh tahap: dari spesifikasi model hingga analisis mediasi. Tahap 1–4 menyiapkan model, tahap 5–6 mengevaluasi pengukuran, dan tahap 7–10 menguji hipotesis serta daya prediksi.</p>
+<h3 id="41-model-penelitian-dan-hipotesis">4.1 Model penelitian dan hipotesis<a class="headerlink" href="#41-model-penelitian-dan-hipotesis" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Kode</th>
+<th>Hipotesis</th>
+<th>Jalur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1</td>
+<td>Persepsi kerentanan berpengaruh positif terhadap niat PSN</td>
+<td>PK → NI</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>Persepsi keparahan berpengaruh positif terhadap niat PSN</td>
+<td>PS → NI</td>
+</tr>
+<tr>
+<td>H3</td>
+<td>Persepsi manfaat berpengaruh positif terhadap niat PSN</td>
+<td>PM → NI</td>
+</tr>
+<tr>
+<td>H4</td>
+<td>Persepsi hambatan berpengaruh negatif terhadap niat PSN</td>
+<td>PH → NI</td>
+</tr>
+<tr>
+<td>H5</td>
+<td>Efikasi diri berpengaruh positif terhadap niat PSN</td>
+<td>EF → NI</td>
+</tr>
+<tr>
+<td>H6</td>
+<td>Niat berpengaruh positif terhadap perilaku PSN</td>
+<td>NI → PR</td>
+</tr>
+<tr>
+<td>H7</td>
+<td>Efikasi diri berpengaruh positif terhadap perilaku PSN</td>
+<td>EF → PR</td>
+</tr>
+<tr>
+<td>H8</td>
+<td>Persepsi hambatan berpengaruh negatif terhadap perilaku PSN</td>
+<td>PH → PR</td>
+</tr>
+<tr>
+<td>H9a–e</td>
+<td>Niat memediasi pengaruh PK, PS, PM, PH, dan EF terhadap perilaku PSN</td>
+<td>X → NI → PR</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Gambar 4.1 Model penelitian HBM dan hipotesis" src="../assets/img/gambar-model-penelitian-hbm.png" /></p>
+<p><em>Gambar 4.1 Model penelitian HBM dan hipotesis.</em></p>
+<p>Niat menjadi simpul tengah: kelima faktor HBM mengarah ke niat, sedangkan efikasi diri dan hambatan juga diuji pengaruh langsungnya terhadap perilaku.</p>
+<h3 id="42-langkah-analisis-di-smartpls-4">4.2 Langkah analisis di SmartPLS 4<a class="headerlink" href="#42-langkah-analisis-di-smartpls-4" title="Permanent link">&para;</a></h3>
+<p><strong>Cara kerja algoritma PLS-SEM.</strong> Algoritma bekerja secara iteratif dalam dua tahap yang diulang hingga konvergen:</p>
+<ol>
+<li><strong>Outer approximation:</strong> skor sementara setiap konstruk dihitung sebagai kombinasi tertimbang indikatornya.</li>
+<li><strong>Inner approximation:</strong> skor konstruk diperbarui berdasarkan konstruk lain yang terhubung dengannya dalam model struktural. Bobot hubungan antarkonstruk ditentukan oleh <em>weighting scheme</em>; <em>path weighting scheme</em> adalah pilihan yang dianjurkan.</li>
+<li><strong>Pembaruan bobot:</strong> <em>outer weight</em> dihitung ulang dari skor hasil <em>inner approximation</em>, dengan Mode A (<em>correlation weights</em>) untuk konstruk reflektif atau Mode B (<em>regression weights</em>) untuk konstruk formatif.</li>
+<li><strong>Uji konvergensi:</strong> iterasi berhenti bila perubahan bobot antariterasi lebih kecil dari kriteria henti (10⁻⁷).</li>
+<li><strong>Estimasi akhir:</strong> setelah konvergen, skor konstruk final dipakai untuk menghitung loading, koefisien jalur (regresi OLS), dan R².</li>
+</ol>
+<p>Karena estimasi bersifat parsial (satu blok regresi pada satu waktu), PLS tetap dapat berjalan pada model kompleks dengan sampel yang relatif kecil.</p>
+<p><strong>Langkah analisis:</strong></p>
+<ol>
+<li><strong>Persiapan data.</strong> Periksa data hilang, <em>straight-lining</em>, dan outlier. Beri kode data hilang yang seragam (misalnya −99). Simpan data dalam format .csv, .xlsx, .txt, atau .sav. Baris pertama berisi nama variabel tanpa spasi.</li>
+<li><strong>Impor data.</strong> Buat proyek baru (<em>New project</em>), lalu pilih <em>Import data file</em>. Periksa ringkasan deskriptif (rerata, simpangan baku, skewness, kurtosis) dan pastikan jumlah observasi sesuai (n = 300).</li>
+<li><strong>Gambar model.</strong> Pilih <em>Create model</em> dengan tipe PLS-SEM. Seret indikator ke kanvas, beri nama konstruk, lalu hubungkan konstruk dengan panah sesuai hipotesis. Indikator demografis (ID, Umur, JK, Pendidikan, Wilayah) tidak dimasukkan ke model.</li>
+<li><strong>Atur dan jalankan algoritma PLS-SEM.</strong> Pengaturan bawaan: <em>path weighting scheme</em>, iterasi maksimum 3.000, kriteria henti 10⁻⁷, data distandardisasi. Pastikan algoritma konvergen (jumlah iterasi jauh di bawah batas maksimum).</li>
+<li><strong>Evaluasi model pengukuran (Bab 3).</strong> Baca <em>Outer loadings</em>, <em>Construct reliability and validity</em>, dan <em>Discriminant validity</em> (HTMT, Fornell–Larcker, <em>cross loadings</em>). Hapus item bermasalah satu per satu dan ulangi tahap 4.</li>
+<li><strong>Uji signifikansi HTMT.</strong> Jalankan <em>Bootstrapping</em> dan baca batas atas CI 97,5% HTMT pada laporan <em>Discriminant validity</em>.</li>
+<li><strong>Evaluasi kolinearitas struktural.</strong> Baca <em>Collinearity statistics (VIF) – Inner model</em>; seluruh nilai sebaiknya &lt; 3.</li>
+<li><strong>Bootstrapping jalur.</strong> Jalankan <em>Bootstrapping</em> dengan 5.000 subsampel (10.000 untuk hasil akhir publikasi), metode CI persentil, uji dua arah (atau satu arah bila hipotesis berarah dan dinyatakan sejak awal), α = 0,05. Pilih opsi hasil lengkap agar <em>Specific indirect effects</em> dan <em>Total effects</em> tersedia.</li>
+<li><strong>Evaluasi daya penjelas dan prediksi.</strong> Laporkan R², R² adjusted, dan f² dari hasil algoritma PLS-SEM. Jalankan <em>PLSpredict</em> (k = 10 fold, 10 repetisi), lalu bandingkan Q²predict, RMSE, dan MAE terhadap model regresi linear (LM). Sejak SmartPLS 4, <em>blindfolding</em> tidak lagi tersedia dan digantikan oleh PLSpredict dan CVPAT (<a href="https://smartpls.com/documentation/algorithms-and-techniques/resampling-and-inference/blindfolding">SmartPLS, Blindfolding</a>).</li>
+<li><strong>Analisis mediasi.</strong> Klasifikasikan mediasi berdasarkan signifikansi efek tidak langsung dan efek langsung (tabel 4.3).</li>
+</ol>
+<h3 id="43-bootstrapping">4.3 Bootstrapping<a class="headerlink" href="#43-bootstrapping" title="Permanent link">&para;</a></h3>
+<p><em>Bootstrapping</em> adalah teknik <em>resampling</em> nonparametrik untuk menaksir ketelitian (<em>standard error</em>) dan signifikansi suatu estimasi tanpa mengasumsikan bentuk distribusi data (Efron &amp; Tibshirani, 1993). Teknik ini wajib dalam PLS-SEM karena PLS tidak memiliki rumus <em>standard error</em> analitis seperti regresi biasa.</p>
+<p><strong>Mengapa diperlukan.</strong> Koefisien jalur yang kita peroleh hanya berasal dari satu sampel. Bila penelitian diulang pada sampel lain, nilainya akan sedikit berbeda. Pertanyaannya: seberapa besar variasi tersebut, dan apakah nilai nol (tidak ada pengaruh) masih termasuk dalam rentang variasi itu? Karena kita tidak dapat mengulang survei ribuan kali, <em>bootstrapping</em> menyimulasikannya dengan memperlakukan sampel sebagai "miniatur populasi".</p>
+<p><img alt="Gambar 4.2 Proses bootstrapping" src="../assets/img/gambar-proses-bootstrapping.png" /></p>
+<p><em>Gambar 4.2 Proses bootstrapping.</em></p>
+<p><strong>Langkah kerja:</strong></p>
+<ol>
+<li>Estimasi model pada data asli (n = 300) menghasilkan koefisien asli, disebut <em>original sample</em> (O).</li>
+<li>Ambil sampel baru berukuran sama (300) secara acak <strong>dengan pengembalian</strong> (<em>with replacement</em>). Akibatnya satu responden bisa terambil dua kali atau lebih, sementara responden lain tidak terambil.</li>
+<li>Jalankan ulang algoritma PLS pada sampel baru tersebut dan simpan seluruh koefisiennya.</li>
+<li>Ulangi langkah 2–3 sebanyak 5.000 kali (disebut <em>subsamples</em>).</li>
+<li>Dari 5.000 nilai tersebut, hitung rata-rata (M), simpangan baku (STDEV, sebagai <em>standard error</em>), nilai t = O/STDEV, nilai p, dan <em>confidence interval</em>.</li>
+</ol>
+<p><strong>Membaca hasil.</strong> Pada metode persentil, CI 95% adalah nilai ke-2,5% dan ke-97,5% dari 5.000 koefisien yang telah diurutkan. Bila rentang tersebut tidak memuat nol, pengaruh dinyatakan signifikan pada α = 0,05.</p>
+<p><img alt="Gambar 4.3 Distribusi bootstrap koefisien jalur EF → PR dan NI → PR" src="../assets/img/gambar-distribusi-bootstrap.png" /></p>
+<p><em>Gambar 4.3 Distribusi bootstrap koefisien jalur EF → PR dan NI → PR.</em></p>
+<p>Distribusi NI → PR berada jauh di kanan nol, sehingga pengaruh niat terhadap perilaku signifikan. Distribusi EF → PR sebagian melewati nol, sehingga pengaruh langsung efikasi diri terhadap perilaku tidak dapat dibedakan dari nol.</p>
+<p><strong>Pengaturan bootstrapping di SmartPLS 4:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Pengaturan</th>
+<th>Pilihan yang dianjurkan</th>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Subsamples</em></td>
+<td>5.000 (eksplorasi); 10.000 (hasil akhir publikasi)</td>
+<td>Makin banyak subsampel, makin stabil nilai p dan CI; waktu komputasi bertambah</td>
+</tr>
+<tr>
+<td><em>Amount of results</em></td>
+<td><em>Complete</em></td>
+<td>Diperlukan agar <em>specific indirect effects</em>, <em>total effects</em>, dan CI HTMT tersedia</td>
+</tr>
+<tr>
+<td><em>Confidence interval method</em></td>
+<td><em>Percentile bootstrap</em></td>
+<td>Metode yang dianjurkan Hair et al. (2022); BCa dipakai bila distribusi bootstrap sangat miring</td>
+</tr>
+<tr>
+<td><em>Test type</em></td>
+<td><em>Two tailed</em></td>
+<td><em>One tailed</em> hanya bila arah hipotesis ditetapkan sebelum analisis</td>
+</tr>
+<tr>
+<td><em>Significance level</em></td>
+<td>0,05</td>
+<td>Menentukan batas CI (95%) dan nilai t kritis</td>
+</tr>
+<tr>
+<td><em>Random seed</em></td>
+<td><em>Fixed seed</em></td>
+<td>Membuat hasil dapat direplikasi; dengan <em>random seed</em> nilai STDEV, t, p sedikit berubah tiap <em>run</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Catatan.</strong> <em>Bootstrapping</em> tidak mengubah estimasi koefisien (O). Yang dihasilkan adalah ketelitian dan signifikansinya. Karena itu, koefisien dibaca dari algoritma PLS, sedangkan signifikansi dibaca dari <em>bootstrapping</em>.</p>
+<h3 id="44-klasifikasi-mediasi-zhao-et-al-2010-nitzl-et-al-2016">4.4 Klasifikasi mediasi (Zhao et al., 2010; Nitzl et al., 2016)<a class="headerlink" href="#44-klasifikasi-mediasi-zhao-et-al-2010-nitzl-et-al-2016" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Efek tidak langsung (a×b)</th>
+<th>Efek langsung (c′)</th>
+<th>Jenis mediasi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Signifikan</td>
+<td>Tidak signifikan</td>
+<td><em>Indirect-only</em> (mediasi penuh)</td>
+</tr>
+<tr>
+<td>Signifikan</td>
+<td>Signifikan, arah sama dengan a×b</td>
+<td>Komplementer (mediasi parsial)</td>
+</tr>
+<tr>
+<td>Signifikan</td>
+<td>Signifikan, arah berlawanan</td>
+<td>Kompetitif (mediasi parsial)</td>
+</tr>
+<tr>
+<td>Tidak signifikan</td>
+<td>Signifikan</td>
+<td><em>Direct-only</em> (tidak ada mediasi)</td>
+</tr>
+<tr>
+<td>Tidak signifikan</td>
+<td>Tidak signifikan</td>
+<td>Tidak ada efek</td>
+</tr>
+</tbody>
+</table>
+<p>Uji Sobel tidak dianjurkan karena mengasumsikan distribusi normal efek tidak langsung. Gunakan confidence interval (CI) bootstrap persentil.</p>
+<h3 id="45-analisis-lanjutan-opsional">4.5 Analisis lanjutan (opsional)<a class="headerlink" href="#45-analisis-lanjutan-opsional" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Multigroup analysis (MGA):</strong> membandingkan koefisien jalur antara wilayah perkotaan dan perdesaan (variabel <code>Wilayah</code>), didahului uji invariansi pengukuran MICOM.</li>
+<li><strong>Importance–performance map analysis (IPMA):</strong> memetakan konstruk dengan pengaruh total tinggi tetapi kinerja rendah sebagai prioritas intervensi promosi kesehatan.</li>
+<li><strong>CVPAT:</strong> menguji apakah daya prediksi model lebih baik secara signifikan dibanding <em>indicator average</em> dan model linear.</li>
+</ul>
+<h3 id="46-analisis-moderasi">4.6 Analisis moderasi<a class="headerlink" href="#46-analisis-moderasi" title="Permanent link">&para;</a></h3>
+<p>Moderasi menguji apakah kekuatan atau arah hubungan antara dua konstruk bergantung pada konstruk ketiga (moderator). Contoh dalam kesehatan: apakah dukungan keluarga memperkuat pengaruh niat terhadap perilaku PSN, sehingga kesenjangan niat–perilaku (<em>intention–behavior gap</em>) lebih kecil pada keluarga dengan dukungan tinggi.</p>
+<p><strong>Jenis moderator.</strong> Moderator kontinu (skor konstruk) diuji dengan <em>interaction term</em>. Moderator kategorik (misalnya wilayah perkotaan dan perdesaan) lebih tepat diuji dengan <em>multigroup analysis</em> (MGA).</p>
+<p><strong>Cara membentuk interaction term di SmartPLS 4:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Pendekatan</th>
+<th>Cara kerja</th>
+<th>Kapan dipakai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Two-stage</em> (bawaan SmartPLS 4)</td>
+<td>Skor konstruk dari tahap 1 dikalikan untuk membentuk <em>interaction term</em> tunggal</td>
+<td>Pilihan umum; wajib bila prediktor atau moderator formatif</td>
+</tr>
+<tr>
+<td><em>Product indicator</em></td>
+<td>Setiap indikator prediktor dikalikan dengan setiap indikator moderator</td>
+<td>Hanya untuk konstruk reflektif; jumlah indikator cepat membengkak</td>
+</tr>
+<tr>
+<td><em>Orthogonalizing</em></td>
+<td>Residu dari regresi produk indikator terhadap indikator asal dipakai sebagai indikator interaksi</td>
+<td>Bila ingin mengurangi kolinearitas antara efek utama dan interaksi</td>
+</tr>
+</tbody>
+</table>
+<p>Becker et al. (2018) menganjurkan pendekatan <em>two-stage</em> dengan data terstandardisasi untuk sebagian besar situasi.</p>
+<p><strong>Langkah di SmartPLS 4:</strong></p>
+<ol>
+<li>Klik kanan konstruk endogen, lalu pilih <em>Add moderating effect</em>.</li>
+<li>Tentukan konstruk moderator dan prediktor yang dimoderasi; pilih metode <em>two-stage</em>.</li>
+<li>Jalankan <em>PLS-SEM algorithm</em> dan <em>bootstrapping</em> (5.000 subsampel).</li>
+<li>Uji signifikansi jalur <em>interaction term</em> terhadap konstruk endogen.</li>
+<li>Baca grafik <em>simple slope analysis</em> yang disediakan SmartPLS: garis hubungan prediktor–endogen pada moderator rendah (−1 SD), rata-rata, dan tinggi (+1 SD).</li>
+</ol>
+<p><strong>Interpretasi:</strong></p>
+<ul>
+<li><em>Interaction term</em> positif dan signifikan: moderator memperkuat hubungan.</li>
+<li><em>Interaction term</em> negatif dan signifikan: moderator memperlemah hubungan.</li>
+<li>Efek utama prediktor dibaca sebagai efek pada nilai moderator rata-rata (karena data terstandardisasi).</li>
+<li>Ukuran efek moderasi (f²) umumnya kecil. Kenny (2018) menyarankan ambang 0,005 / 0,01 / 0,025 untuk efek kecil / sedang / besar.</li>
+</ul>
+<p><strong>Praktik baik pelaporan.</strong> Laporkan β, <em>t-statistic</em>, <em>p-value</em>, CI 95%, f², dan keputusan hipotesis dalam satu tabel. Sertakan grafik <em>simple slope</em> untuk moderasi yang signifikan.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Kembali ke atas
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../03-validitas-reliabilitas-fit/" class="md-footer__link md-footer__link--prev" aria-label="Sebelumnya: Bab 3. Validitas, Reliabilitas, Model Fit">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sebelumnya
+              </span>
+              <div class="md-ellipsis">
+                Bab 3. Validitas, Reliabilitas, Model Fit
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../05-sem-pls-hoc/" class="md-footer__link md-footer__link--next" aria-label="Selanjutnya: Bab 5. SEM-PLS HOC">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Selanjutnya
+              </span>
+              <div class="md-ellipsis">
+                Bab 5. SEM-PLS HOC
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Moch. Thoriq Assegaf Al-Ayubi · Konten CC BY 4.0 · Kode MIT
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Tersalin ke clipboard", "clipboard.copy": "Salin ke clipboard", "search.result.more.one": "1 lagi di halaman ini", "search.result.more.other": "# lagi di halaman ini", "search.result.none": "Tidak ada dokumen yang sesuai", "search.result.one": "1 dokumen ditemukan", "search.result.other": "# dokumen ditemukan", "search.result.placeholder": "Ketik untuk mulai pencarian", "search.result.term.missing": "Tidak ada", "select.version": "Pilih versi"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../assets/js/mathjax-config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

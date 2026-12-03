@@ -1,0 +1,1504 @@
+
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Modul pelatihan CFA, SEM-PLS standar, dan SEM-PLS higher-order construct dengan studi kasus perilaku PSN 3M Plus, lengkap dengan data dummy.">
+      
+      
+        <meta name="author" content="Moch. Thoriq Assegaf Al-Ayubi">
+      
+      
+        <link rel="canonical" href="https://thoriqalayubi12.github.io/CFA_dan_SEMPLS/03-validitas-reliabilitas-fit/">
+      
+      
+        <link rel="prev" href="../02-cfa-model-pengukuran/">
+      
+      
+        <link rel="next" href="../04-sem-pls-standar/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Bab 3. Validitas, Reliabilitas, Model Fit - Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-3-uji-validitas-reliabilitas-dan-model-fit" class="md-skip">
+          Lewati ke isi
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" class="md-header__button md-logo" aria-label="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 3. Validitas, Reliabilitas, Model Fit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Mode gelap"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode gelap" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Mode terang"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode terang" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cari" placeholder="Cari" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cari">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Kosongkan" aria-label="Kosongkan" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Mempersiapkan pencarian
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS" title="Ke repositori" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    ThoriqAlayubi12/CFA_dan_SEMPLS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasi" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" class="md-nav__button md-logo" aria-label="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS" title="Ke repositori" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    ThoriqAlayubi12/CFA_dan_SEMPLS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pendahuluan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-pengantar-sem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1. Pengantar SEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-cfa-model-pengukuran/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2. CFA dan Model Pengukuran
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3. Validitas, Reliabilitas, Model Fit
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3. Validitas, Reliabilitas, Model Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-validitas-konvergen-dan-reliabilitas-model-reflektif" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Validitas konvergen dan reliabilitas (model reflektif)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-validitas-diskriminan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Validitas diskriminan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-model-formatif" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Model formatif
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-model-struktural" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Model struktural
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-kecocokan-model-model-fit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Kecocokan model (model fit)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-bias-metode-umum-common-method-bias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Bias metode umum (common method bias)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-kamus-parameter-arti-kegunaan-dan-cara-membaca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 Kamus parameter: arti, kegunaan, dan cara membaca
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-algoritma-pengecekan-parameter-tindakan-dan-konsekuensi-bila-tidak-memenuhi-cut-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8 Algoritma pengecekan parameter: tindakan dan konsekuensi bila tidak memenuhi cut-off
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-sem-pls-standar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4. SEM-PLS Standar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-sem-pls-hoc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5. SEM-PLS HOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-penyajian-interpretasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6. Penyajian dan Interpretasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-data-dummy-latihan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7. Data Dummy dan Latihan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../referensi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daftar Referensi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-validitas-konvergen-dan-reliabilitas-model-reflektif" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Validitas konvergen dan reliabilitas (model reflektif)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-validitas-diskriminan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Validitas diskriminan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-model-formatif" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Model formatif
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-model-struktural" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Model struktural
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-kecocokan-model-model-fit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Kecocokan model (model fit)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-bias-metode-umum-common-method-bias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Bias metode umum (common method bias)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-kamus-parameter-arti-kegunaan-dan-cara-membaca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 Kamus parameter: arti, kegunaan, dan cara membaca
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-algoritma-pengecekan-parameter-tindakan-dan-konsekuensi-bila-tidak-memenuhi-cut-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8 Algoritma pengecekan parameter: tindakan dan konsekuensi bila tidak memenuhi cut-off
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="bab-3-uji-validitas-reliabilitas-dan-model-fit">Bab 3. Uji Validitas, Reliabilitas, dan Model Fit<a class="headerlink" href="#bab-3-uji-validitas-reliabilitas-dan-model-fit" title="Permanent link">&para;</a></h1>
+<p>Bab ini merangkum kriteria evaluasi beserta ambang batas yang lazim dirujuk. Ambang batas adalah pedoman, bukan aturan mutlak; setiap keputusan menghapus item harus mempertimbangkan validitas isi.</p>
+<h3 id="31-validitas-konvergen-dan-reliabilitas-model-reflektif">3.1 Validitas konvergen dan reliabilitas (model reflektif)<a class="headerlink" href="#31-validitas-konvergen-dan-reliabilitas-model-reflektif" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Ukuran</th>
+<th>Ambang</th>
+<th>Rujukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reliabilitas indikator</td>
+<td><em>Outer loading</em> (λ)</td>
+<td>≥ 0,708 ideal; 0,40–0,708 dipertimbangkan; &lt; 0,40 dihapus</td>
+<td>Hair et al. (2022)</td>
+</tr>
+<tr>
+<td>Konsistensi internal</td>
+<td>Cronbach's alpha</td>
+<td>0,70–0,95 (≥ 0,60 untuk penelitian eksploratif)</td>
+<td>Hair et al. (2019)</td>
+</tr>
+<tr>
+<td>Reliabilitas komposit</td>
+<td>ρA (rho_A)</td>
+<td>0,70–0,95</td>
+<td>Dijkstra &amp; Henseler (2015)</td>
+</tr>
+<tr>
+<td>Reliabilitas komposit</td>
+<td>ρC (rho_C, CR)</td>
+<td>0,70–0,95; &gt; 0,95 menandakan redundansi item</td>
+<td>Hair et al. (2019)</td>
+</tr>
+<tr>
+<td>Validitas konvergen</td>
+<td>AVE</td>
+<td>≥ 0,50</td>
+<td>Fornell &amp; Larcker (1981)</td>
+</tr>
+</tbody>
+</table>
+<p>Item bermuatan 0,40–0,708 hanya dihapus bila penghapusannya menaikkan AVE atau CR melewati ambang dan tidak merusak validitas isi. Hapus item satu per satu, lalu jalankan ulang algoritma setiap kali.</p>
+<p>Rumus utama:</p>
+<div class="arithmatex">\[
+\rho_C = \frac{\left(\sum_{i=1}^{K} \lambda_i\right)^2}{\left(\sum_{i=1}^{K} \lambda_i\right)^2 + \sum_{i=1}^{K} \left(1-\lambda_i^2\right)}
+\qquad
+\mathrm{AVE} = \frac{1}{K}\sum_{i=1}^{K} \lambda_i^2
+\]</div>
+<h3 id="32-validitas-diskriminan">3.2 Validitas diskriminan<a class="headerlink" href="#32-validitas-diskriminan" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Aturan</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HTMT (utama)</td>
+<td>&lt; 0,85 untuk konstruk yang berbeda secara konseptual; &lt; 0,90 untuk konstruk yang mirip</td>
+<td>Uji tambahan: batas atas CI 95% bootstrap HTMT &lt; 0,85 atau &lt; 0,90 (Henseler et al., 2015)</td>
+</tr>
+<tr>
+<td>Fornell–Larcker</td>
+<td>√AVE suatu konstruk &gt; korelasinya dengan konstruk lain</td>
+<td>Kurang sensitif; dilaporkan sebagai pelengkap</td>
+</tr>
+<tr>
+<td><em>Cross-loading</em></td>
+<td>Loading item pada konstruknya &gt; loading pada konstruk lain</td>
+<td>Kriteria paling longgar</td>
+</tr>
+</tbody>
+</table>
+<div class="arithmatex">\[
+\mathrm{HTMT}_{ij} = \frac{\bar{r}_{\text{hetero}(i,j)}}{\sqrt{\bar{r}_{\text{mono}(i)} \cdot \bar{r}_{\text{mono}(j)}}}
+\]</div>
+<p>Pembilang adalah rata-rata korelasi antarindikator lintas konstruk; penyebut adalah rata-rata geometrik korelasi antarindikator di dalam masing-masing konstruk.</p>
+<h3 id="33-model-formatif">3.3 Model formatif<a class="headerlink" href="#33-model-formatif" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Aturan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Validitas konvergen</td>
+<td>Korelasi konstruk formatif dengan ukuran global (item tunggal) ≥ 0,70</td>
+</tr>
+<tr>
+<td>Kolinearitas</td>
+<td>VIF &lt; 3 ideal; &lt; 5 masih dapat diterima</td>
+</tr>
+<tr>
+<td><em>Outer weight</em></td>
+<td>Diuji dengan bootstrapping; indikator dipertahankan bila signifikan</td>
+</tr>
+<tr>
+<td><em>Outer loading</em></td>
+<td>Bila weight tidak signifikan, indikator tetap dipertahankan bila loading ≥ 0,50 atau signifikan</td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-model-struktural">3.4 Model struktural<a class="headerlink" href="#34-model-struktural" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Aturan</th>
+<th>Rujukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kolinearitas antarkonstruk</td>
+<td>VIF &lt; 3 ideal; &lt; 5 dapat diterima</td>
+<td>Hair et al. (2019)</td>
+</tr>
+<tr>
+<td>Signifikansi jalur</td>
+<td>Bootstrapping 5.000–10.000 subsampel; CI persentil 95% tidak memuat nol</td>
+<td>Hair et al. (2022)</td>
+</tr>
+<tr>
+<td>R²</td>
+<td>0,75 / 0,50 / 0,25 = substansial / moderat / lemah (bergantung bidang)</td>
+<td>Hair et al. (2019)</td>
+</tr>
+<tr>
+<td>f²</td>
+<td>0,02 / 0,15 / 0,35 = kecil / sedang / besar</td>
+<td>Cohen (1988)</td>
+</tr>
+<tr>
+<td>Q²predict</td>
+<td>&gt; 0 = model lebih baik dari prediksi rerata; 0,25 dan 0,50 = sedang dan besar</td>
+<td>Shmueli et al. (2019)</td>
+</tr>
+<tr>
+<td>RMSE/MAE PLS vs LM</td>
+<td>Seluruh item PLS &lt; LM = daya prediksi tinggi; mayoritas = sedang; minoritas = rendah; tidak ada = tidak memiliki daya prediksi</td>
+<td>Shmueli et al. (2019)</td>
+</tr>
+</tbody>
+</table>
+<div class="arithmatex">\[
+f^2 = \frac{R^2_{\text{included}} - R^2_{\text{excluded}}}{1 - R^2_{\text{included}}}
+\]</div>
+<p>Dalam penelitian perilaku kesehatan, R² sekitar 0,30–0,40 lazim dijumpai karena perilaku dipengaruhi banyak faktor di luar model. Interpretasi R² sebaiknya dibandingkan dengan studi sejenis.</p>
+<p>Sebagai pembanding, Chin (1998) mengusulkan kategori R² 0,67 / 0,33 / 0,19 = substansial / moderat / lemah. Sebutkan kategori mana yang dirujuk dalam laporan.</p>
+<p><strong>Catatan tentang Q² blindfolding.</strong> Pada SmartPLS 3, relevansi prediktif dinilai dengan Q² Stone–Geisser dari prosedur <em>blindfolding</em> (Q² &gt; 0 relevan; 0,02 / 0,15 / 0,35 = kecil / sedang / besar). SmartPLS 4 tidak lagi menyediakan <em>blindfolding</em> karena prosedur ini hanya menilai prediksi <em>in-sample</em>. Gunakan Q²predict dari PLSpredict sebagai penggantinya. Bila membaca artikel lama yang melaporkan Q² <em>blindfolding</em>, pahami bahwa nilainya tidak setara dengan Q²predict.</p>
+<h3 id="35-kecocokan-model-model-fit">3.5 Kecocokan model (model fit)<a class="headerlink" href="#35-kecocokan-model-model-fit" title="Permanent link">&para;</a></h3>
+<p><strong>CB-SEM.</strong> Kecocokan global menjadi syarat utama. Ambang yang umum dirujuk (Hu &amp; Bentler, 1999; Kline, 2023):</p>
+<table>
+<thead>
+<tr>
+<th>Indeks</th>
+<th>Baik</th>
+<th>Dapat diterima</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>χ²/df</td>
+<td>≤ 2</td>
+<td>≤ 3</td>
+</tr>
+<tr>
+<td>CFI, TLI</td>
+<td>≥ 0,95</td>
+<td>≥ 0,90</td>
+</tr>
+<tr>
+<td>RMSEA</td>
+<td>≤ 0,06</td>
+<td>≤ 0,08</td>
+</tr>
+<tr>
+<td>SRMR</td>
+<td>≤ 0,08</td>
+<td>≤ 0,10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PLS-SEM.</strong> SmartPLS melaporkan SRMR, d_ULS, d_G, χ², dan NFI untuk model jenuh (<em>saturated</em>) dan model terestimasi. Pedoman yang lazim adalah SRMR &lt; 0,08 dan NFI &gt; 0,90. Uji kecocokan eksak berbasis bootstrap menyatakan model cocok bila d_ULS dan d_G berada di bawah kuantil 95% (HI95) atau 99% (HI99) distribusi bootstrap.</p>
+<p>Hair et al. (2019; 2022) mengingatkan bahwa indeks kecocokan dalam PLS-SEM masih berkembang. Indeks ini sebaiknya diperlakukan sebagai informasi pelengkap, bukan dasar menolak model. Indeks <em>Goodness-of-Fit</em> (GoF) Tenenhaus tidak direkomendasikan karena tidak mampu membedakan model yang valid dari yang tidak valid (Henseler &amp; Sarstedt, 2013).</p>
+<h3 id="36-bias-metode-umum-common-method-bias">3.6 Bias metode umum (common method bias)<a class="headerlink" href="#36-bias-metode-umum-common-method-bias" title="Permanent link">&para;</a></h3>
+<p>Data survei laporan diri berisiko mengalami bias metode umum. Uji <em>full collinearity</em> (Kock, 2015) dilakukan dengan meregresikan skor seluruh konstruk terhadap satu variabel acak. Bila seluruh VIF ≤ 3,3, model dinyatakan bebas dari bias metode umum yang berarti.</p>
+<h3 id="37-kamus-parameter-arti-kegunaan-dan-cara-membaca">3.7 Kamus parameter: arti, kegunaan, dan cara membaca<a class="headerlink" href="#37-kamus-parameter-arti-kegunaan-dan-cara-membaca" title="Permanent link">&para;</a></h3>
+<p>Subbab ini menjelaskan setiap parameter yang muncul pada laporan SmartPLS. Gunakan sebagai rujukan cepat saat membaca output.</p>
+<p><strong>Tabel 3.1</strong> Parameter model pengukuran</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Apa itu</th>
+<th>Kegunaan</th>
+<th>Cara membaca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Outer loading</em> (λ)</td>
+<td>Korelasi antara indikator dan skor konstruknya (model reflektif)</td>
+<td>Menilai seberapa baik item mencerminkan konstruk</td>
+<td>≥ 0,708 berarti konstruk menjelaskan ≥ 50% varians item</td>
+</tr>
+<tr>
+<td><em>Indicator reliability</em> (λ²)</td>
+<td>Kuadrat loading; proporsi varians item yang dijelaskan konstruk</td>
+<td>Dasar keputusan mempertahankan atau menghapus item</td>
+<td>≥ 0,50</td>
+</tr>
+<tr>
+<td><em>Outer weight</em> (w)</td>
+<td>Bobot relatif indikator saat membentuk skor konstruk</td>
+<td>Parameter utama model formatif: menunjukkan kontribusi unik tiap indikator</td>
+<td>Diuji signifikansinya dengan <em>bootstrapping</em></td>
+</tr>
+<tr>
+<td>Cronbach's alpha</td>
+<td>Reliabilitas konsistensi internal dengan asumsi semua loading sama</td>
+<td>Batas bawah (konservatif) reliabilitas</td>
+<td>0,70–0,95</td>
+</tr>
+<tr>
+<td>ρA (rho_A)</td>
+<td>Reliabilitas komposit menurut Dijkstra–Henseler</td>
+<td>Estimasi reliabilitas yang paling sesuai untuk PLS; nilainya di antara alpha dan ρC</td>
+<td>0,70–0,95</td>
+</tr>
+<tr>
+<td>ρC (rho_C, <em>composite reliability</em>)</td>
+<td>Reliabilitas komposit yang memperhitungkan loading berbeda</td>
+<td>Batas atas (liberal) reliabilitas</td>
+<td>0,70–0,95; &gt; 0,95 menandakan item terlalu mirip</td>
+</tr>
+<tr>
+<td>AVE (<em>average variance extracted</em>)</td>
+<td>Rata-rata λ² seluruh indikator satu konstruk</td>
+<td>Validitas konvergen: konstruk menjelaskan lebih dari separuh varians indikatornya</td>
+<td>≥ 0,50</td>
+</tr>
+<tr>
+<td>HTMT (<em>heterotrait–monotrait ratio</em>)</td>
+<td>Perkiraan korelasi antar dua konstruk bila keduanya diukur sempurna</td>
+<td>Validitas diskriminan: memastikan dua konstruk benar-benar berbeda</td>
+<td>&lt; 0,85 (konsep berbeda) atau &lt; 0,90 (konsep mirip)</td>
+</tr>
+<tr>
+<td>Kriteria Fornell–Larcker</td>
+<td>Perbandingan √AVE dengan korelasi antarkonstruk</td>
+<td>Validitas diskriminan pelengkap</td>
+<td>√AVE &gt; korelasi dengan konstruk lain</td>
+</tr>
+<tr>
+<td><em>Cross-loading</em></td>
+<td>Korelasi item dengan konstruk lain</td>
+<td>Mendeteksi item yang "salah tempat"</td>
+<td>Loading pada konstruk sendiri harus tertinggi</td>
+</tr>
+<tr>
+<td><em>Outer</em> VIF</td>
+<td><em>Variance inflation factor</em> antar indikator satu konstruk</td>
+<td>Mendeteksi kolinearitas indikator formatif</td>
+<td>&lt; 3 (ideal), &lt; 5 (dapat diterima)</td>
+</tr>
+<tr>
+<td><em>Latent variable score</em></td>
+<td>Skor konstruk tiap responden (kombinasi linear indikator)</td>
+<td>Input HOC dua tahap, IPMA, dan analisis lanjutan</td>
+<td>Terstandardisasi: rerata 0, SD 1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.2</strong> Parameter model struktural dan prediksi</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Apa itu</th>
+<th>Kegunaan</th>
+<th>Cara membaca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Inner</em> VIF</td>
+<td>Kolinearitas antar konstruk prediktor pada satu konstruk endogen</td>
+<td>Memastikan koefisien jalur tidak bias akibat prediktor yang tumpang tindih</td>
+<td>&lt; 3 (ideal), &lt; 5 (dapat diterima)</td>
+</tr>
+<tr>
+<td><em>Path coefficient</em> (β)</td>
+<td>Koefisien regresi terstandar antarkonstruk</td>
+<td>Besar dan arah pengaruh</td>
+<td>Rentang −1 sampai +1; kenaikan 1 SD prediktor diikuti perubahan β SD pada konstruk endogen</td>
+</tr>
+<tr>
+<td><em>Original sample</em> (O) dan <em>sample mean</em> (M)</td>
+<td>O = estimasi dari data asli; M = rata-rata estimasi seluruh subsampel bootstrap</td>
+<td>Selisih O dan M yang besar menandakan bias atau distribusi tidak stabil</td>
+<td>O yang dilaporkan sebagai estimasi</td>
+</tr>
+<tr>
+<td><em>Standard deviation</em> (STDEV)</td>
+<td>Simpangan baku distribusi bootstrap; setara <em>standard error</em></td>
+<td>Mengukur ketelitian estimasi</td>
+<td>Makin kecil makin presisi</td>
+</tr>
+<tr>
+<td><em>t-statistic</em></td>
+<td>O dibagi STDEV</td>
+<td>Uji signifikansi</td>
+<td>≥ 1,96 (dua arah, α = 0,05); ≥ 1,645 (satu arah)</td>
+</tr>
+<tr>
+<td><em>p-value</em></td>
+<td>Peluang memperoleh koefisien sebesar itu bila sebenarnya tidak ada pengaruh (H0 benar)</td>
+<td>Keputusan hipotesis</td>
+<td>&lt; 0,05 berarti signifikan</td>
+</tr>
+<tr>
+<td><em>Confidence interval</em> (CI 95%)</td>
+<td>Rentang nilai koefisien populasi yang masuk akal</td>
+<td>Uji signifikansi sekaligus presisi</td>
+<td>Tidak memuat nol berarti signifikan</td>
+</tr>
+<tr>
+<td>R²</td>
+<td>Proporsi varians konstruk endogen yang dijelaskan prediktornya</td>
+<td>Daya penjelas (<em>explanatory power</em>)</td>
+<td>0,25 / 0,50 / 0,75 = lemah / moderat / substansial</td>
+</tr>
+<tr>
+<td>R² <em>adjusted</em></td>
+<td>R² yang dikoreksi jumlah prediktor dan sampel</td>
+<td>Membandingkan model dengan jumlah prediktor berbeda</td>
+<td>Selalu ≤ R²</td>
+</tr>
+<tr>
+<td>f²</td>
+<td>Perubahan R² bila satu prediktor dikeluarkan</td>
+<td>Relevansi praktis (<em>effect size</em>) setiap jalur</td>
+<td>0,02 / 0,15 / 0,35 = kecil / sedang / besar</td>
+</tr>
+<tr>
+<td><em>Specific indirect effect</em></td>
+<td>Hasil kali jalur yang dilalui (a × b)</td>
+<td>Analisis mediasi</td>
+<td>Signifikan bila CI 95% tidak memuat nol</td>
+</tr>
+<tr>
+<td><em>Total effect</em></td>
+<td>Efek langsung + seluruh efek tidak langsung</td>
+<td>Besar pengaruh keseluruhan; dasar IPMA</td>
+<td>Dibaca seperti β</td>
+</tr>
+<tr>
+<td>Q²predict</td>
+<td>1 − (SSE prediksi PLS / SSE prediksi rerata <em>training sample</em>)</td>
+<td>Daya prediksi <em>out-of-sample</em></td>
+<td>&gt; 0 berarti model lebih baik dari prediksi naif</td>
+</tr>
+<tr>
+<td>RMSE dan MAE</td>
+<td>Rata-rata besar kesalahan prediksi; RMSE lebih peka terhadap kesalahan besar</td>
+<td>Membandingkan prediksi PLS dengan model linear (LM)</td>
+<td>PLS &lt; LM pada sebagian besar item berarti daya prediksi baik</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.3</strong> Parameter kecocokan model (<em>model fit</em>)</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Apa itu</th>
+<th>Kegunaan</th>
+<th>Cara membaca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRMR (<em>standardized root mean square residual</em>)</td>
+<td>Rata-rata selisih antara korelasi observasi dan korelasi yang diturunkan model</td>
+<td>Indeks fit absolut; tersedia di PLS-SEM dan CB-SEM</td>
+<td>&lt; 0,08</td>
+</tr>
+<tr>
+<td>NFI (<em>normed fit index</em>)</td>
+<td>1 − (χ² model / χ² model <em>null</em>)</td>
+<td>Perbaikan fit dibanding model tanpa hubungan</td>
+<td>&gt; 0,90</td>
+</tr>
+<tr>
+<td>d_ULS dan d_G</td>
+<td>Jarak kuadrat Euclidean dan jarak geodesik antara matriks korelasi empiris dan yang diturunkan model</td>
+<td>Uji kecocokan eksak berbasis <em>bootstrapping</em></td>
+<td>Nilai &lt; kuantil HI95 berarti model cocok</td>
+</tr>
+<tr>
+<td>χ² (<em>chi-square</em>)</td>
+<td>Uji perbedaan matriks kovarians sampel (S) dan model (Σ)</td>
+<td>Uji kecocokan eksak pada CB-SEM</td>
+<td>p &gt; 0,05 berarti cocok; sangat peka terhadap ukuran sampel</td>
+</tr>
+<tr>
+<td>χ²/df</td>
+<td>χ² dibagi derajat bebas</td>
+<td>Mengurangi kepekaan χ² terhadap ukuran sampel</td>
+<td>≤ 3</td>
+</tr>
+<tr>
+<td>CFI (<em>comparative fit index</em>)</td>
+<td>Perbaikan fit relatif terhadap model <em>null</em>, dikoreksi derajat bebas</td>
+<td>Indeks fit inkremental utama</td>
+<td>≥ 0,95 (baik), ≥ 0,90 (dapat diterima)</td>
+</tr>
+<tr>
+<td>TLI (<em>Tucker–Lewis index</em>)</td>
+<td>Mirip CFI dengan penalti untuk model yang kompleks</td>
+<td>Menghindari model yang terlalu banyak parameter</td>
+<td>≥ 0,95 (baik), ≥ 0,90 (dapat diterima)</td>
+</tr>
+<tr>
+<td>RMSEA (<em>root mean square error of approximation</em>)</td>
+<td>Besar ketidakcocokan per derajat bebas</td>
+<td>Indeks fit yang memperhitungkan parsimoni</td>
+<td>≤ 0,06 (baik), ≤ 0,08 (dapat diterima)</td>
+</tr>
+<tr>
+<td><em>Standardized loading</em> (CFA)</td>
+<td>Loading faktor terstandar pada CB-SEM</td>
+<td>Validitas konvergen pada CFA</td>
+<td>≥ 0,50 (minimum), ≥ 0,70 (ideal)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="38-algoritma-pengecekan-parameter-tindakan-dan-konsekuensi-bila-tidak-memenuhi-cut-off">3.8 Algoritma pengecekan parameter: tindakan dan konsekuensi bila tidak memenuhi cut-off<a class="headerlink" href="#38-algoritma-pengecekan-parameter-tindakan-dan-konsekuensi-bila-tidak-memenuhi-cut-off" title="Permanent link">&para;</a></h3>
+<p>Evaluasi SEM-PLS bukan sekadar mencocokkan output dengan angka ambang. Evaluasi adalah prosedur keputusan berjenjang (<em>decision rule</em>): parameter apa yang diperiksa, apa tindakannya bila tidak memenuhi cut-off, dan apa konsekuensi metodologis bila kondisi itu dibiarkan tanpa perbaikan (<em>remedial action</em>).</p>
+<p><img alt="Gambar 3.1 Logika umum algoritma evaluasi parameter" src="../assets/img/gambar-algoritma-evaluasi.png" /></p>
+<p><em>Gambar 3.1 Logika umum algoritma evaluasi parameter.</em></p>
+<p><strong>Prinsip kehati-hatian.</strong> Penghapusan indikator tidak boleh dilakukan semata-mata untuk mengejar angka statistik. Setiap keputusan perlu ditimbang bersama validitas isi (<em>content validity</em>) dan dilakukan satu per satu, karena menghapus satu indikator mengubah struktur korelasi dan parameter indikator lain.</p>
+<p><strong>Tabel 3.4</strong> Algoritma <em>outer loading</em> (konstruk reflektif)</p>
+<table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan</th>
+<th>Konsekuensi bila diabaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>≥ 0,708</td>
+<td>Pertahankan indikator</td>
+<td>–</td>
+</tr>
+<tr>
+<td>0,40–0,708</td>
+<td>Hapus hanya bila penghapusan menaikkan ρC atau AVE hingga memenuhi cut-off; bila tidak, pertahankan</td>
+<td>Konstruk berisiko memuat item yang tidak konsisten dengan domain konsepnya</td>
+</tr>
+<tr>
+<td>&lt; 0,40</td>
+<td>Hapus indikator</td>
+<td>Item menyumbang varians <em>error</em> besar, menurunkan AVE dan ρC, serta dapat mendistorsi koefisien jalur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.5</strong> Algoritma reliabilitas konstruk (Cronbach's alpha, ρA, ρC)</p>
+<table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan</th>
+<th>Konsekuensi bila diabaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0,70–0,95</td>
+<td>Pertahankan</td>
+<td>–</td>
+</tr>
+<tr>
+<td>0,60–0,70</td>
+<td>Dapat diterima untuk penelitian eksploratif; perbaiki item pada studi lanjutan</td>
+<td>Interpretasi perlu lebih hati-hati</td>
+</tr>
+<tr>
+<td>&lt; 0,60</td>
+<td>Telusuri item bermasalah melalui loading; revisi item atau kumpulkan data ulang</td>
+<td>Konstruk tidak diukur konsisten; koefisien jalur tidak dapat diandalkan</td>
+</tr>
+<tr>
+<td>&gt; 0,95</td>
+<td>Periksa redundansi item (isi terlalu mirip); pertimbangkan penyederhanaan</td>
+<td>Konstruk diukur terlalu sempit sehingga validitas isi berkurang</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.6</strong> Algoritma AVE</p>
+<table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan</th>
+<th>Konsekuensi bila diabaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>≥ 0,50</td>
+<td>Lanjutkan ke validitas diskriminan</td>
+<td>–</td>
+</tr>
+<tr>
+<td>&lt; 0,50</td>
+<td>Hapus indikator dengan loading terendah satu per satu, estimasi ulang, hitung ulang AVE; bila tetap gagal, tinjau definisi konstruk (mungkin tidak unidimensional)</td>
+<td>Varians <em>error</em> lebih besar daripada varians yang dijelaskan; semua jalur yang melibatkan konstruk ini meragukan meskipun signifikan</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.7</strong> Algoritma validitas diskriminan</p>
+<table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan</th>
+<th>Konsekuensi bila diabaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HTMT ≥ 0,85 (atau ≥ 0,90)</td>
+<td>Periksa CI bootstrap HTMT; bila batas atas di bawah cut-off, validitas masih dapat didukung; bila tidak, gabungkan konstruk atau revisi item</td>
+<td>Efek satu konstruk "tertukar" dengan konstruk lain sehingga β dan R² bias</td>
+</tr>
+<tr>
+<td>Fornell–Larcker: √AVE &lt; korelasi</td>
+<td>Tinjau perbedaan konseptual kedua konstruk; hapus item yang tumpang tindih; konfirmasi dengan HTMT</td>
+<td>Dua konstruk sebenarnya mengukur hal yang sama; jalur antarkeduanya tidak bermakna</td>
+</tr>
+<tr>
+<td><em>Cross-loading</em> lebih tinggi pada konstruk lain</td>
+<td>Hapus indikator atau pindahkan ke konstruk yang lebih sesuai secara konseptual</td>
+<td>Batas konseptual antarkonstruk kabur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.8</strong> Algoritma konstruk formatif</p>
+<table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan</th>
+<th>Konsekuensi bila diabaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VIF ≥ 5 (idealnya &lt; 3)</td>
+<td>Gabungkan indikator yang sangat berkorelasi menjadi indeks, hapus indikator redundan, atau bentuk HOC</td>
+<td><em>Outer weight</em> tidak stabil; tandanya bisa berbalik dari teori</td>
+</tr>
+<tr>
+<td><em>Weight</em> tidak signifikan, loading ≥ 0,50</td>
+<td>Pertahankan: kontribusi absolutnya memadai</td>
+<td>Bila langsung dihapus, dimensi konseptual dapat hilang</td>
+</tr>
+<tr>
+<td><em>Weight</em> tidak signifikan, loading &lt; 0,50</td>
+<td>Pertimbangkan penghapusan, kecuali ada alasan teoretis kuat</td>
+<td>Menambah <em>noise</em> pada skor konstruk tanpa kontribusi berarti</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tabel 3.9</strong> Algoritma <em>inner model</em></p>
+<table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan</th>
+<th>Konsekuensi bila diabaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VIF <em>inner</em> ≥ 5 (idealnya &lt; 3)</td>
+<td>Gabungkan prediktor yang sangat berkorelasi, hapus salah satu, atau bentuk HOC</td>
+<td><em>Standard error</em> membesar; jalur yang sebenarnya berpengaruh tampak tidak signifikan (<em>type II error</em>) dan tanda koefisien menyesatkan</td>
+</tr>
+<tr>
+<td>Jalur tidak signifikan</td>
+<td>Tinjau dasar teori; periksa kemungkinan mediasi penuh, moderasi, atau sampel kurang sebelum menyimpulkan hipotesis ditolak</td>
+<td>Efek tidak langsung yang signifikan terlewat</td>
+</tr>
+<tr>
+<td>R² rendah (&lt; 0,25)</td>
+<td>Tinjau kelengkapan model; mungkin ada prediktor relevan yang belum dimasukkan</td>
+<td>R² rendah disalahartikan sebagai model gagal, padahal lazim pada perilaku kesehatan</td>
+</tr>
+<tr>
+<td>Q²predict ≤ 0</td>
+<td>Periksa spesifikasi struktural dan pengukuran konstruk endogen; nilai relevansi prediktif prediktor</td>
+<td>Klaim manfaat prediktif model tidak berdasar</td>
+</tr>
+<tr>
+<td>SRMR &gt; 0,08</td>
+<td>Tinjau kemungkinan salah spesifikasi (arah hubungan, jalur yang hilang)</td>
+<td>Kecocokan model dengan data dipertanyakan</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Konsekuensi lintas tahap.</strong> <em>Inner model</em> hanya dievaluasi setelah <em>outer model</em> dinyatakan valid dan reliabel. Kegagalan <em>outer model</em> yang tidak ditindaklanjuti terbawa ke <em>inner model</em>: koefisien jalur, R², f², dan Q²predict dari konstruk yang pengukurannya belum valid tidak dapat ditafsirkan secara sahih, betapa pun signifikan angkanya.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Kembali ke atas
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../02-cfa-model-pengukuran/" class="md-footer__link md-footer__link--prev" aria-label="Sebelumnya: Bab 2. CFA dan Model Pengukuran">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sebelumnya
+              </span>
+              <div class="md-ellipsis">
+                Bab 2. CFA dan Model Pengukuran
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../04-sem-pls-standar/" class="md-footer__link md-footer__link--next" aria-label="Selanjutnya: Bab 4. SEM-PLS Standar">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Selanjutnya
+              </span>
+              <div class="md-ellipsis">
+                Bab 4. SEM-PLS Standar
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Moch. Thoriq Assegaf Al-Ayubi · Konten CC BY 4.0 · Kode MIT
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Tersalin ke clipboard", "clipboard.copy": "Salin ke clipboard", "search.result.more.one": "1 lagi di halaman ini", "search.result.more.other": "# lagi di halaman ini", "search.result.none": "Tidak ada dokumen yang sesuai", "search.result.one": "1 dokumen ditemukan", "search.result.other": "# dokumen ditemukan", "search.result.placeholder": "Ketik untuk mulai pencarian", "search.result.term.missing": "Tidak ada", "select.version": "Pilih versi"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../assets/js/mathjax-config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

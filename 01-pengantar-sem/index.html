@@ -1,0 +1,1173 @@
+
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Modul pelatihan CFA, SEM-PLS standar, dan SEM-PLS higher-order construct dengan studi kasus perilaku PSN 3M Plus, lengkap dengan data dummy.">
+      
+      
+        <meta name="author" content="Moch. Thoriq Assegaf Al-Ayubi">
+      
+      
+        <link rel="canonical" href="https://thoriqalayubi12.github.io/CFA_dan_SEMPLS/01-pengantar-sem/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../02-cfa-model-pengukuran/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Bab 1. Pengantar SEM - Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-1-pengantar-sem" class="md-skip">
+          Lewati ke isi
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" class="md-header__button md-logo" aria-label="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 1. Pengantar SEM
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Mode gelap"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode gelap" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Mode terang"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode terang" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cari" placeholder="Cari" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cari">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Kosongkan" aria-label="Kosongkan" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Mempersiapkan pencarian
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS" title="Ke repositori" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    ThoriqAlayubi12/CFA_dan_SEMPLS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasi" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" class="md-nav__button md-logo" aria-label="Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Modul CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS" title="Ke repositori" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    ThoriqAlayubi12/CFA_dan_SEMPLS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pendahuluan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1. Pengantar SEM
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1. Pengantar SEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-istilah-dasar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Istilah dasar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-dua-pendekatan-sem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Dua pendekatan SEM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kapan-memilih-pls-sem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Kapan memilih PLS-SEM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-ukuran-sampel-minimum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Ukuran sampel minimum
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.4 Ukuran sampel minimum">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#perhitungan-sampel-dengan-gpower" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Perhitungan sampel dengan G*Power
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-notasi-diagram-di-smartpls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Notasi diagram di SmartPLS
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-cfa-model-pengukuran/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2. CFA dan Model Pengukuran
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-validitas-reliabilitas-fit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3. Validitas, Reliabilitas, Model Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-sem-pls-standar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4. SEM-PLS Standar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-sem-pls-hoc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5. SEM-PLS HOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-penyajian-interpretasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6. Penyajian dan Interpretasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-data-dummy-latihan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7. Data Dummy dan Latihan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../referensi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daftar Referensi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-istilah-dasar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Istilah dasar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-dua-pendekatan-sem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Dua pendekatan SEM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kapan-memilih-pls-sem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Kapan memilih PLS-SEM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-ukuran-sampel-minimum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Ukuran sampel minimum
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.4 Ukuran sampel minimum">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#perhitungan-sampel-dengan-gpower" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Perhitungan sampel dengan G*Power
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-notasi-diagram-di-smartpls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Notasi diagram di SmartPLS
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="bab-1-pengantar-sem">Bab 1. Pengantar SEM<a class="headerlink" href="#bab-1-pengantar-sem" title="Permanent link">&para;</a></h1>
+<p>SEM adalah teknik analisis multivariat generasi kedua. Teknik ini mengestimasi secara simultan hubungan antara konstruk yang tidak teramati langsung dan indikatornya, sekaligus hubungan antarkonstruk. Dalam kesehatan, banyak variabel kunci bersifat laten: persepsi risiko, literasi kesehatan, efikasi diri, kepatuhan minum obat, kualitas pelayanan, dan kualitas hidup.</p>
+<h3 id="11-istilah-dasar">1.1 Istilah dasar<a class="headerlink" href="#11-istilah-dasar" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Istilah</th>
+<th>Pengertian</th>
+<th>Contoh pada studi kasus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variabel laten (konstruk)</td>
+<td>Konsep teoretis yang tidak dapat diukur langsung</td>
+<td>Efikasi Diri (EF)</td>
+</tr>
+<tr>
+<td>Indikator (variabel manifes, item)</td>
+<td>Variabel teramati yang mengukur konstruk</td>
+<td>EF1–EF4 (skala Likert 1–5)</td>
+</tr>
+<tr>
+<td>Konstruk eksogen</td>
+<td>Konstruk yang tidak dijelaskan oleh konstruk lain dalam model</td>
+<td>PK, PS, PM, PH, EF</td>
+</tr>
+<tr>
+<td>Konstruk endogen</td>
+<td>Konstruk yang dijelaskan oleh konstruk lain</td>
+<td>NI, PR</td>
+</tr>
+<tr>
+<td>Model pengukuran (<em>outer model</em>)</td>
+<td>Hubungan konstruk dengan indikatornya</td>
+<td>EF → EF1, EF2, EF3, EF4</td>
+</tr>
+<tr>
+<td>Model struktural (<em>inner model</em>)</td>
+<td>Hubungan antarkonstruk sesuai hipotesis</td>
+<td>EF → NI → PR</td>
+</tr>
+<tr>
+<td>Mediator</td>
+<td>Konstruk endogen yang menjembatani pengaruh konstruk lain</td>
+<td>NI</td>
+</tr>
+</tbody>
+</table>
+<h3 id="12-dua-pendekatan-sem">1.2 Dua pendekatan SEM<a class="headerlink" href="#12-dua-pendekatan-sem" title="Permanent link">&para;</a></h3>
+<p>SEM terbagi menjadi dua keluarga besar yang saling melengkapi. Pemilihan didasarkan pada tujuan penelitian, bukan sekadar ukuran sampel atau distribusi data.</p>
+<table>
+<thead>
+<tr>
+<th>Aspek</th>
+<th>CB-SEM (berbasis kovarians)</th>
+<th>PLS-SEM (berbasis varians/komposit)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tujuan utama</td>
+<td>Konfirmasi teori, kecocokan model global</td>
+<td>Prediksi dan penjelasan varians konstruk endogen</td>
+</tr>
+<tr>
+<td>Pandangan konstruk</td>
+<td><em>Common factor</em></td>
+<td>Komposit (kombinasi linear indikator)</td>
+</tr>
+<tr>
+<td>Estimator</td>
+<td><em>Maximum likelihood</em> (ML) dan variannya</td>
+<td>Rangkaian regresi OLS iteratif</td>
+</tr>
+<tr>
+<td>Kecocokan model</td>
+<td>Inti evaluasi (χ², CFI, TLI, RMSEA, SRMR)</td>
+<td>Pelengkap (SRMR, NFI); fokus pada R² dan daya prediksi</td>
+</tr>
+<tr>
+<td>Konstruk formatif</td>
+<td>Terbatas, butuh syarat identifikasi</td>
+<td>Mudah ditangani (Mode B)</td>
+</tr>
+<tr>
+<td>Ukuran sampel</td>
+<td>Umumnya besar (≥200) untuk model kompleks</td>
+<td>Lebih fleksibel, tetap butuh analisis daya</td>
+</tr>
+<tr>
+<td>Skor konstruk</td>
+<td>Tidak tunggal (<em>factor indeterminacy</em>)</td>
+<td>Tersedia untuk analisis lanjutan</td>
+</tr>
+<tr>
+<td>Perangkat</td>
+<td>AMOS, Mplus, lavaan, SmartPLS 4 (modul CB-SEM)</td>
+<td>SmartPLS 4, seminr (R), ADANCO</td>
+</tr>
+</tbody>
+</table>
+<p>Perbedaan mendasar kedua pendekatan terletak pada cara memandang konstruk dan pada apa yang dioptimalkan saat estimasi.</p>
+<p>CB-SEM memandang konstruk sebagai <em>common factor</em>: faktor hanya terbentuk dari varians yang dimiliki bersama oleh seluruh indikatornya. Varians yang tidak dimiliki bersama dipisahkan sebagai <em>measurement error</em> (δ). Algoritma CB-SEM mencari parameter (loading, koefisien jalur, varians) yang membuat matriks kovarians yang diturunkan dari model, Σ(θ), semirip mungkin dengan matriks kovarians sampel (S). Karena itu, pertanyaan utama CB-SEM adalah: apakah teori yang kita susun mampu mereproduksi pola hubungan dalam data? Jawabannya diberikan oleh uji χ² dan indeks <em>goodness of fit</em>.</p>
+<p>PLS-SEM memandang konstruk sebagai <em>composite</em>, yaitu jumlah tertimbang (<em>weighted sum</em>) dari indikatornya. Algoritma PLS menaksir bobot (<em>weights</em>) secara iteratif, membentuk skor konstruk, lalu menaksir koefisien jalur dengan regresi OLS. Tujuannya adalah memaksimalkan varians konstruk endogen yang dapat dijelaskan (R²). Pertanyaan utama PLS-SEM adalah: seberapa baik model menjelaskan dan memprediksi konstruk target?</p>
+<p>Konsekuensi praktisnya ada empat:</p>
+<ol>
+<li><strong>Bias estimasi.</strong> Bila data sesungguhnya mengikuti model <em>common factor</em>, komposit PLS ikut memuat sebagian <em>error</em>. Akibatnya loading cenderung sedikit lebih tinggi dan koefisien jalur sedikit lebih rendah daripada nilai populasi. Bias ini mengecil seiring bertambahnya jumlah indikator dan ukuran sampel. <em>Consistent PLS</em> (PLSc) tersedia di SmartPLS untuk mengoreksinya.</li>
+<li><strong>Asumsi distribusi dan inferensi.</strong> Estimator ML pada CB-SEM mengasumsikan normalitas multivariat (tersedia varian <em>robust</em>). PLS-SEM tidak mengasumsikan distribusi tertentu; signifikansi diuji dengan <em>bootstrapping</em> (subbab 4.3).</li>
+<li><strong>Identifikasi model.</strong> CB-SEM memerlukan model yang teridentifikasi (derajat bebas ≥ 0, idealnya ≥ 3 indikator per faktor). PLS-SEM tidak memiliki masalah identifikasi, sehingga konstruk dengan satu atau dua indikator dan konstruk formatif lebih mudah ditangani.</li>
+<li><strong>Evaluasi model.</strong> CB-SEM menitikberatkan kecocokan model global. PLS-SEM menitikberatkan kualitas pengukuran, R², f², dan daya prediksi <em>out-of-sample</em>.</li>
+</ol>
+<p>Sebagai analogi, CB-SEM menguji apakah "peta" (teori) sesuai dengan "wilayah" (data) secara keseluruhan. PLS-SEM menggunakan peta tersebut untuk membangun alat penjelas dan prediksi terbaik bagi tujuan tertentu. Dalam penelitian kesehatan, validasi struktur faktor instrumen kualitas hidup lebih cocok dengan CB-SEM. Analisis determinan perilaku pencegahan penyakit dengan banyak konstruk dan mediator lebih cocok dengan PLS-SEM. Pemilihan metode sebaiknya didasarkan pada tujuan penelitian dan sifat konstruk, bukan semata-mata karena sampel kecil atau data tidak normal.</p>
+<p><img alt="Gambar 1.1 Logika estimasi CB-SEM dan PLS-SEM" src="../assets/img/gambar-cbsem-vs-plssem.png" /></p>
+<p><em>Gambar 1.1 Logika estimasi CB-SEM dan PLS-SEM.</em></p>
+<p>Pada CB-SEM panah mengalir dari faktor ke indikator dan setiap indikator memiliki <em>error</em> tersendiri; pada PLS-SEM indikator digabung dengan bobot w menjadi satu skor komposit.</p>
+<p>SmartPLS 4 kini menyediakan PLS-SEM dan CB-SEM dalam satu lingkungan kerja, termasuk CFA berbasis ML (<a href="https://smartpls.com/documentation/algorithms-and-techniques/cfa">SmartPLS, CFA</a>). Peserta dapat menjalankan CFA klasik dan SEM-PLS pada data yang sama.</p>
+<h3 id="13-kapan-memilih-pls-sem">1.3 Kapan memilih PLS-SEM<a class="headerlink" href="#13-kapan-memilih-pls-sem" title="Permanent link">&para;</a></h3>
+<p>PLS-SEM tepat digunakan bila:</p>
+<ul>
+<li>Tujuan penelitian adalah memprediksi atau menjelaskan konstruk target, misalnya faktor penentu perilaku pencegahan penyakit.</li>
+<li>Model kompleks, dengan banyak konstruk, mediator, atau <em>higher-order construct</em>.</li>
+<li>Model memuat konstruk formatif, misalnya indeks status sosial ekonomi.</li>
+<li>Skor konstruk dibutuhkan untuk analisis lanjutan, misalnya IPMA atau pemetaan prioritas intervensi.</li>
+<li>Teori masih berkembang dan penelitian bersifat eksploratif-konfirmatori.</li>
+</ul>
+<p>CB-SEM lebih tepat bila tujuan utamanya menguji kecocokan teori secara global dengan asumsi <em>common factor</em>, misalnya validasi struktur faktor instrumen baru lintas populasi.</p>
+<h3 id="14-ukuran-sampel-minimum">1.4 Ukuran sampel minimum<a class="headerlink" href="#14-ukuran-sampel-minimum" title="Permanent link">&para;</a></h3>
+<p>Aturan "10 kali jumlah panah" tidak lagi direkomendasikan karena mengabaikan besar efek dan daya uji. Metode <em>inverse square root</em> (Kock &amp; Hadaya, 2018) menaksir sampel minimum dari koefisien jalur terkecil yang diharapkan (p_min), pada α = 5% dan daya 80%:</p>
+<div class="arithmatex">\[
+n_{\min} &gt; \left( \frac{2{,}486}{\left| p_{\min} \right|} \right)^{2}
+\]</div>
+<table>
+<thead>
+<tr>
+<th>Koefisien jalur terkecil yang diharapkan</th>
+<th>Sampel minimum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0,10</td>
+<td>619</td>
+</tr>
+<tr>
+<td>0,15</td>
+<td>275</td>
+</tr>
+<tr>
+<td>0,20</td>
+<td>155</td>
+</tr>
+<tr>
+<td>0,25</td>
+<td>99</td>
+</tr>
+<tr>
+<td>0,30</td>
+<td>69</td>
+</tr>
+</tbody>
+</table>
+<p>Studi kasus (n = 300) memadai untuk mendeteksi koefisien jalur sekitar 0,15 atau lebih. Alternatif lain adalah analisis daya dengan G*Power berdasarkan jumlah prediktor maksimum pada satu konstruk endogen.</p>
+<h4 id="perhitungan-sampel-dengan-gpower">Perhitungan sampel dengan G*Power<a class="headerlink" href="#perhitungan-sampel-dengan-gpower" title="Permanent link">&para;</a></h4>
+<p>G*Power (Faul et al., 2009) menghitung sampel minimum berdasarkan analisis daya uji (<em>power analysis</em>). Dalam PLS-SEM, perhitungan dilakukan pada bagian model yang paling "berat", yaitu konstruk endogen yang menerima panah terbanyak. Pada studi kasus, konstruk tersebut adalah Niat (NI) yang menerima 5 panah (PK, PS, PM, PH, EF).</p>
+<p>Langkah di G*Power 3.1:</p>
+<ol>
+<li><strong>Test family:</strong> pilih <em>F tests</em>.</li>
+<li><strong>Statistical test:</strong> pilih <em>Linear multiple regression: Fixed model, R² deviation from zero</em>.</li>
+<li><strong>Type of power analysis:</strong> pilih <em>A priori: Compute required sample size – given α, power, and effect size</em>.</li>
+<li><strong>Input parameters:</strong><ul>
+<li><em>Effect size f²</em> = 0,15 (efek sedang menurut Cohen). Bila peneliti memiliki perkiraan R² dari studi terdahulu, klik <em>Determine</em> dan masukkan R² tersebut.</li>
+<li><em>α err prob</em> = 0,05.</li>
+<li><em>Power (1−β err prob)</em> = 0,80 (secara umum dalam penelitian kesehatan masyarakat berbasis populasi) atau 0,95 (lebih ketat).</li>
+<li><em>Number of predictors</em> = 5.</li>
+</ul>
+</li>
+<li>Klik <strong>Calculate</strong>.</li>
+</ol>
+<p>Hasil untuk studi kasus (f² = 0,15; α = 0,05; power = 0,80; 5 prediktor): <em>noncentrality parameter</em> λ = 13,80; <em>critical F</em> = 2,32; <em>numerator df</em> = 5; <em>denominator df</em> = 86; <em>total sample size</em> = <strong>92</strong>; <em>actual power</em> = 0,804. <em>Dengan power 0,95, sampel minimum menjadi 138.</em></p>
+<p><img alt="Gambar 1.2 Hasil perhitungan G*Power untuk studi kasus" src="../assets/img/gambar-gpower.png" /></p>
+<p><em>Gambar 1.2 Tampilan G*Power 3.1.9.7 untuk f² = 0,15; α = 0,05; power = 0,80; 5 prediktor.</em></p>
+<p>Makna setiap parameter:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Arti</th>
+<th>Kegunaan dalam perhitungan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>α (<em>type I error</em>)</td>
+<td>Peluang menyimpulkan ada pengaruh padahal sebenarnya tidak ada</td>
+<td>Menentukan batas penolakan H0; umumnya 0,05</td>
+</tr>
+<tr>
+<td>Power (1 − β)</td>
+<td>Peluang mendeteksi pengaruh yang memang ada; β adalah peluang <em>type II error</em></td>
+<td>Makin tinggi power, makin besar sampel yang dibutuhkan</td>
+</tr>
+<tr>
+<td><em>Effect size</em> f²</td>
+<td>Besar pengaruh yang ingin dideteksi, diturunkan dari R²</td>
+<td>Makin kecil efek yang ingin dideteksi, makin besar sampel</td>
+</tr>
+<tr>
+<td><em>Number of predictors</em></td>
+<td>Jumlah panah terbanyak yang menuju satu konstruk endogen</td>
+<td>Menentukan derajat bebas uji F</td>
+</tr>
+<tr>
+<td>λ (<em>noncentrality parameter</em>)</td>
+<td>f² × n; ukuran seberapa jauh distribusi F di bawah H1 bergeser dari H0</td>
+<td>Dipakai G*Power untuk menghitung power aktual</td>
+</tr>
+</tbody>
+</table>
+<p>Hubungan R² dan f² untuk tombol <em>Determine</em>:</p>
+<div class="arithmatex">\[
+f^2 = \frac{R^2}{1 - R^2}
+\]</div>
+<p>Contoh: perkiraan R² = 0,13 menghasilkan f² ≈ 0,15.</p>
+<p><strong>Tabel 1.1</strong> Sampel minimum G*Power menurut jumlah prediktor, <em>effect size</em>, dan power (α = 0,05)</p>
+<table>
+<thead>
+<tr>
+<th>Jumlah prediktor</th>
+<th>f² 0,02; power 0,80</th>
+<th>f² 0,15; power 0,80</th>
+<th>f² 0,35; power 0,80</th>
+<th>f² 0,02; power 0,95</th>
+<th>f² 0,15; power 0,95</th>
+<th>f² 0,35; power 0,95</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>395</td>
+<td>55</td>
+<td>25</td>
+<td>652</td>
+<td>89</td>
+<td>40</td>
+</tr>
+<tr>
+<td>2</td>
+<td>485</td>
+<td>68</td>
+<td>31</td>
+<td>776</td>
+<td>107</td>
+<td>48</td>
+</tr>
+<tr>
+<td>3</td>
+<td>550</td>
+<td>77</td>
+<td>36</td>
+<td>863</td>
+<td>119</td>
+<td>54</td>
+</tr>
+<tr>
+<td>4</td>
+<td>602</td>
+<td>85</td>
+<td>40</td>
+<td>934</td>
+<td>129</td>
+<td>59</td>
+</tr>
+<tr>
+<td>5</td>
+<td>647</td>
+<td>92</td>
+<td>43</td>
+<td>995</td>
+<td>138</td>
+<td>63</td>
+</tr>
+<tr>
+<td>6</td>
+<td>688</td>
+<td>98</td>
+<td>46</td>
+<td>1.050</td>
+<td>146</td>
+<td>67</td>
+</tr>
+<tr>
+<td>7</td>
+<td>725</td>
+<td>103</td>
+<td>49</td>
+<td>1.099</td>
+<td>153</td>
+<td>70</td>
+</tr>
+<tr>
+<td>8</td>
+<td>759</td>
+<td>109</td>
+<td>52</td>
+<td>1.145</td>
+<td>160</td>
+<td>74</td>
+</tr>
+</tbody>
+</table>
+<p>Rekomendasi praktis:</p>
+<ul>
+<li>Hitung sampel dengan G<em>Power dan metode <em>inverse square root</em>, lalu gunakan angka yang lebih besar. Pada studi kasus, G</em>Power memberi 92 (power 0,80), sedangkan <em>inverse square root</em> untuk p_min = 0,15 memberi 275.</li>
+<li>Tambahkan cadangan untuk <em>non-response</em> atau data tidak lengkap: n_akhir = n / (1 − proporsi <em>non-response</em>). Dengan perkiraan <em>non-response</em> 10%, 275 menjadi 306.</li>
+<li>Bila desain sampling bertahap (<em>cluster sampling</em>), kalikan dengan <em>design effect</em>.</li>
+</ul>
+<h3 id="15-notasi-diagram-di-smartpls">1.5 Notasi diagram di SmartPLS<a class="headerlink" href="#15-notasi-diagram-di-smartpls" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Lingkaran (biru) = konstruk; persegi panjang (kuning) = indikator.</li>
+<li>Panah dari konstruk ke indikator = pengukuran reflektif (Mode A); panah dari indikator ke konstruk = pengukuran formatif (Mode B).</li>
+<li>Panah antarkonstruk = hipotesis jalur struktural; angka di panah adalah koefisien jalur (β) setelah estimasi.</li>
+<li>Angka di dalam lingkaran konstruk endogen adalah R².</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Kembali ke atas
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="Sebelumnya: Pendahuluan">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sebelumnya
+              </span>
+              <div class="md-ellipsis">
+                Pendahuluan
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../02-cfa-model-pengukuran/" class="md-footer__link md-footer__link--next" aria-label="Selanjutnya: Bab 2. CFA dan Model Pengukuran">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Selanjutnya
+              </span>
+              <div class="md-ellipsis">
+                Bab 2. CFA dan Model Pengukuran
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Moch. Thoriq Assegaf Al-Ayubi · Konten CC BY 4.0 · Kode MIT
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Tersalin ke clipboard", "clipboard.copy": "Salin ke clipboard", "search.result.more.one": "1 lagi di halaman ini", "search.result.more.other": "# lagi di halaman ini", "search.result.none": "Tidak ada dokumen yang sesuai", "search.result.one": "1 dokumen ditemukan", "search.result.other": "# dokumen ditemukan", "search.result.placeholder": "Ketik untuk mulai pencarian", "search.result.term.missing": "Tidak ada", "select.version": "Pilih versi"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../assets/js/mathjax-config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
