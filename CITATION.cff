@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Bila menggunakan modul atau data ini, mohon sitasi sebagai berikut."
 title: "Modul Pelatihan CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan"
 type: dataset
-version: 1.0.0
-date-released: 2026-12-03
+version: 1.0.1
+date-released: 2026-12-04
 authors:
   - family-names: Al-Ayubi
     given-names: Moch. Thoriq Assegaf

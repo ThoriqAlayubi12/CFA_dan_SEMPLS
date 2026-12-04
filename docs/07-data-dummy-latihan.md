@@ -1,12 +1,12 @@
 # Bab 7. Data Dummy dan Latihan Praktik SEM-PLS
 
-Data latihan berisi 300 responden, 5 variabel demografis, dan 31 item Likert untuk 7 konstruk. Data disimulasikan dari model HBM yang diketahui, sehingga hasil analisis dapat dicocokkan dengan kunci di Bab 6. Data ini tidak mewakili populasi nyata dan hanya untuk pelatihan.
+Data latihan berisi 300 responden, ID dan 4 variabel demografis, serta 27 item Likert untuk 7 konstruk. Data disimulasikan dari model HBM yang diketahui, sehingga hasil analisis dapat dicocokkan dengan kunci di Bab 6. Data ini tidak mewakili populasi nyata dan hanya untuk pelatihan.
 
 ### 7.1 File latihan
 
 | File | Isi | Kegunaan |
 | --- | --- | --- |
-| [`data_dummy_psn_sempls.csv`](data/data_dummy_psn_sempls.csv) | 300 baris × 36 kolom (ID, demografi, PK1–PR4) | Diimpor ke SmartPLS 4 untuk Latihan 1–3 |
+| [`data_dummy_psn_sempls.csv`](data/data_dummy_psn_sempls.csv) | 300 baris × 32 kolom (ID, 4 demografi, 27 item PK1–PR4) | Diimpor ke SmartPLS 4 untuk Latihan 1–3 |
 | [`data_dummy_psn_sempls.xlsx`](data/data_dummy_psn_sempls.xlsx) | Sheet *Data*, *Codebook* (bunyi item dan skala), *Data\_Tahap2\_HOC* | Referensi bunyi item; data cadangan tahap 2 |
 | [`data_dummy_psn_tahap2_hoc.csv`](data/data_dummy_psn_tahap2_hoc.csv) | Data asli + kolom `PK_LVS` dan `PS_LVS` | Cadangan Latihan 3 bila ekspor skor gagal |
 
@@ -28,7 +28,7 @@ Skala: item PK, PS, PM, PH, EF, NI memakai Likert 1 (sangat tidak setuju) sampai
 
 - [ ] Buat proyek baru di SmartPLS 4 dan impor `data_dummy_psn_sempls.csv`.
 - [ ] (Opsional, CB-SEM) Buat model CB-SEM berisi 7 konstruk tanpa jalur struktural, jalankan CFA, dan catat loading terstandar serta indeks fit.
-- [ ] Buat model PLS-SEM dengan 31 item dan jalur H1–H8, lalu jalankan algoritma PLS-SEM.
+- [ ] Buat model PLS-SEM dengan 27 item dan jalur H1–H8, lalu jalankan algoritma PLS-SEM.
 - [ ] Identifikasi item dengan loading < 0,40, hapus, lalu jalankan ulang.
 - [ ] Lengkapi tabel reliabilitas, validitas konvergen, dan HTMT.
 
@@ -36,7 +36,7 @@ Kunci Latihan 1:
 
 - Estimasi awal: loading PM4 = 0,385; AVE PM = 0,553. PM4 dihapus; AVE PM naik menjadi 0,692.
 - Model akhir PLS-SEM: Tabel 6.1 dan 6.2.
-- CFA CB-SEM (ML, 30 item): χ² = 298,6; df = 278; χ²/df = 1,07; CFI = 0,994; TLI = 0,993; RMSEA = 0,016; SRMR = 0,035. Loading terstandar 0,507 (PR4) sampai 0,835 (NI1). Angka dari SmartPLS dapat sedikit berbeda bergantung pada varian estimator ML.
+- CFA CB-SEM (ML, 26 item tanpa PM4): χ² = 298,6; df = 278; χ²/df = 1,07; CFI = 0,994; TLI = 0,993; RMSEA = 0,016; SRMR = 0,035. Loading terstandar 0,507 (PR4) sampai 0,835 (NI1). Angka dari SmartPLS dapat sedikit berbeda bergantung pada varian estimator ML.
 - Catatan diskusi: fit CFA yang sangat baik merupakan konsekuensi data simulasi yang dibangkitkan dari model yang benar. Pada data lapangan, fit seperti ini jarang dijumpai.
 
 ### 7.4 Latihan 2: SEM-PLS standar

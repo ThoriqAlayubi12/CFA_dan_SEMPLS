@@ -1,7 +1,7 @@
 # Modul Pelatihan CFA dan SEM-PLS dengan SmartPLS dalam Konteks Kesehatan
 
 **Penyusun:** Moch. Thoriq Assegaf Al-Ayubi  
-**Versi:** 1.0.0 (Desember 2026)
+**Versi:** 1.0.1 (Desember 2026)
 
 !!! info "Unduhan"
     - [E-book EPUB](unduhan/modul-sem-pls-kesehatan.epub)

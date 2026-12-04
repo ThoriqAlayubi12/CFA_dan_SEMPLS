@@ -5,7 +5,7 @@
 
 Modul pelatihan berbahasa Indonesia untuk *confirmatory factor analysis* (CFA) dan *structural equation modeling* berbasis *partial least squares* (SEM-PLS) dengan SmartPLS 4. Seluruh materi memakai satu studi kasus kesehatan masyarakat: determinan perilaku Pemberantasan Sarang Nyamuk (PSN) 3M Plus menurut *Health Belief Model* (n = 300, data dummy).
 
-**Penyusun:** Moch. Thoriq Assegaf Al-Ayubi · **Versi:** 1.0.0 (Desember 2026)
+**Penyusun:** Moch. Thoriq Assegaf Al-Ayubi · **Versi:** 1.0.1 (Desember 2026)
 
 ## Isi modul
 
@@ -71,7 +71,7 @@ Workflow `publish.yml` membangun ulang situs dan EPUB setiap ada *push* ke `main
 
 Lihat [`CITATION.cff`](CITATION.cff). Contoh:
 
-> Al-Ayubi, M. T. A. (2026). *Modul pelatihan CFA dan SEM-PLS dengan SmartPLS dalam konteks kesehatan* (Versi 1.0.0) [Modul pelatihan]. GitHub. https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS
+> Al-Ayubi, M. T. A. (2026). *Modul pelatihan CFA dan SEM-PLS dengan SmartPLS dalam konteks kesehatan* (Versi 1.0.1) [Modul pelatihan]. GitHub. https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS
 
 ## Lisensi
 

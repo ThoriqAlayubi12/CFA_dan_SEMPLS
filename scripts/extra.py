@@ -45,8 +45,8 @@ def cfa(bl, label):
     return load
 
 b0 = dict(blocks); b0["PM"] = ["PM1", "PM2", "PM3", "PM4"]
-cfa(b0, "CFA awal (31 item)")
-l1 = cfa(blocks, "CFA akhir (30 item, tanpa PM4)")
+cfa(b0, "CFA awal (27 item)")
+l1 = cfa(blocks, "CFA akhir (26 item, tanpa PM4)")
 # CR / AVE dari loading terstandar CFA
 for k, v in blocks.items():
     lam = l1[l1.lval.isin(v)]["Est. Std"].values
