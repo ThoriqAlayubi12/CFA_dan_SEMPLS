@@ -3,6 +3,7 @@
 ## 1.0.1 (Desember 2026)
 
 - Koreksi jumlah item dan kolom data latihan pada Bab 7 dan skrip verifikasi: 27 item Likert, 32 kolom (ID, 4 demografi, 27 item), CFA akhir 26 item tanpa PM4.
+- Skrip Stata `scripts/stata/cfa_psn_stata.do` sebagai alternatif CFA (CB-SEM) bagi pengguna SmartPLS 3; Bab 7 Latihan 1 diperbarui.
 
 ## 1.0.0 (Desember 2026)
 

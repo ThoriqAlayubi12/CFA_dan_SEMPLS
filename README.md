@@ -36,7 +36,7 @@ Modul ini mengintegrasikan ringkasan *SEM PLS Mastery: Tuntas dari Pemula hingga
 │   └── unduhan/               # EPUB untuk diunduh dari situs
 ├── epub/                      # Metadata, CSS, dan sampul EPUB
 ├── release/                   # EPUB hasil build
-├── scripts/                   # Skrip Python untuk membangkitkan data dan memverifikasi kunci
+├── scripts/                   # Skrip Python (data, kunci) dan Stata (CFA alternatif)
 ├── mkdocs.yml                 # Konfigurasi situs (MkDocs Material)
 └── .github/workflows/publish.yml   # Build otomatis ke GitHub Pages
 ```

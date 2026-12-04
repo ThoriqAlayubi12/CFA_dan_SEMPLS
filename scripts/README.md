@@ -10,6 +10,7 @@ Jalankan dari akar repositori setelah `pip install -r scripts/requirements.txt`.
 | – | `extra.py` | CFA berbasis ML (semopy) dan PLSpredict | ± 1 menit |
 | – | `gp.py` | Tabel sampel minimum ala G*Power (uji F regresi berganda) | < 5 detik |
 | – | `bootdraw.py` | Distribusi bootstrap jalur untuk Gambar 4.3 | ± 4 menit |
+| – | `stata/cfa_psn_stata.do` | CFA ML di Stata (`sem`): fit, loading, CR, AVE, Fornell–Larcker, HTMT; untuk peserta tanpa CB-SEM di SmartPLS | < 10 detik |
 | – | `pls.py` | Mesin PLS-SEM (Mode A/B, *path weighting scheme*), dipakai skrip lain | – |
 
 Skrip ini untuk verifikasi pengajar. Peserta pelatihan cukup memakai SmartPLS 4.
