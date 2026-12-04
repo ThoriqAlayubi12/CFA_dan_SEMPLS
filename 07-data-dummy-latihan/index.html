@@ -724,7 +724,7 @@
 
 
 <h1 id="bab-7-data-dummy-dan-latihan-praktik-sem-pls">Bab 7. Data Dummy dan Latihan Praktik SEM-PLS<a class="headerlink" href="#bab-7-data-dummy-dan-latihan-praktik-sem-pls" title="Permanent link">&para;</a></h1>
-<p>Data latihan berisi 300 responden, 5 variabel demografis, dan 31 item Likert untuk 7 konstruk. Data disimulasikan dari model HBM yang diketahui, sehingga hasil analisis dapat dicocokkan dengan kunci di Bab 6. Data ini tidak mewakili populasi nyata dan hanya untuk pelatihan.</p>
+<p>Data latihan berisi 300 responden, ID dan 4 variabel demografis, serta 27 item Likert untuk 7 konstruk. Data disimulasikan dari model HBM yang diketahui, sehingga hasil analisis dapat dicocokkan dengan kunci di Bab 6. Data ini tidak mewakili populasi nyata dan hanya untuk pelatihan.</p>
 <h3 id="71-file-latihan">7.1 File latihan<a class="headerlink" href="#71-file-latihan" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -737,7 +737,7 @@
 <tbody>
 <tr>
 <td><a href="../data/data_dummy_psn_sempls.csv"><code>data_dummy_psn_sempls.csv</code></a></td>
-<td>300 baris × 36 kolom (ID, demografi, PK1–PR4)</td>
+<td>300 baris × 32 kolom (ID, 4 demografi, 27 item PK1–PR4)</td>
 <td>Diimpor ke SmartPLS 4 untuk Latihan 1–3</td>
 </tr>
 <tr>
@@ -812,7 +812,7 @@
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Buat proyek baru di SmartPLS 4 dan impor <code>data_dummy_psn_sempls.csv</code>.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> (Opsional, CB-SEM) Buat model CB-SEM berisi 7 konstruk tanpa jalur struktural, jalankan CFA, dan catat loading terstandar serta indeks fit.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Buat model PLS-SEM dengan 31 item dan jalur H1–H8, lalu jalankan algoritma PLS-SEM.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Buat model PLS-SEM dengan 27 item dan jalur H1–H8, lalu jalankan algoritma PLS-SEM.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identifikasi item dengan loading &lt; 0,40, hapus, lalu jalankan ulang.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Lengkapi tabel reliabilitas, validitas konvergen, dan HTMT.</li>
 </ul>
@@ -820,7 +820,7 @@
 <ul>
 <li>Estimasi awal: loading PM4 = 0,385; AVE PM = 0,553. PM4 dihapus; AVE PM naik menjadi 0,692.</li>
 <li>Model akhir PLS-SEM: Tabel 6.1 dan 6.2.</li>
-<li>CFA CB-SEM (ML, 30 item): χ² = 298,6; df = 278; χ²/df = 1,07; CFI = 0,994; TLI = 0,993; RMSEA = 0,016; SRMR = 0,035. Loading terstandar 0,507 (PR4) sampai 0,835 (NI1). Angka dari SmartPLS dapat sedikit berbeda bergantung pada varian estimator ML.</li>
+<li>CFA CB-SEM (ML, 26 item tanpa PM4): χ² = 298,6; df = 278; χ²/df = 1,07; CFI = 0,994; TLI = 0,993; RMSEA = 0,016; SRMR = 0,035. Loading terstandar 0,507 (PR4) sampai 0,835 (NI1). Angka dari SmartPLS dapat sedikit berbeda bergantung pada varian estimator ML.</li>
 <li>Catatan diskusi: fit CFA yang sangat baik merupakan konsekuensi data simulasi yang dibangkitkan dari model yang benar. Pada data lapangan, fit seperti ini jarang dijumpai.</li>
 </ul>
 <h3 id="74-latihan-2-sem-pls-standar">7.4 Latihan 2: SEM-PLS standar<a class="headerlink" href="#74-latihan-2-sem-pls-standar" title="Permanent link">&para;</a></h3>
