@@ -811,16 +811,23 @@
 <h3 id="73-latihan-1-cfa-dan-evaluasi-model-pengukuran">7.3 Latihan 1: CFA dan evaluasi model pengukuran<a class="headerlink" href="#73-latihan-1-cfa-dan-evaluasi-model-pengukuran" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Buat proyek baru di SmartPLS 4 dan impor <code>data_dummy_psn_sempls.csv</code>.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> (Opsional, CB-SEM) Buat model CB-SEM berisi 7 konstruk tanpa jalur struktural, jalankan CFA, dan catat loading terstandar serta indeks fit.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> (Opsional, CB-SEM) Buat model CB-SEM berisi 7 konstruk tanpa jalur struktural, jalankan CFA, dan catat loading terstandar serta indeks fit. SmartPLS 3 tidak menyediakan CB-SEM; gunakan alternatif Stata di bawah.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Buat model PLS-SEM dengan 27 item dan jalur H1–H8, lalu jalankan algoritma PLS-SEM.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identifikasi item dengan loading &lt; 0,40, hapus, lalu jalankan ulang.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Lengkapi tabel reliabilitas, validitas konvergen, dan HTMT.</li>
 </ul>
+<p><strong>Alternatif CFA dengan Stata.</strong> Jalankan <a href="https://github.com/ThoriqAlayubi12/CFA_dan_SEMPLS/blob/main/scripts/stata/cfa_psn_stata.do"><code>scripts/stata/cfa_psn_stata.do</code></a> (Stata 15 atau lebih baru) setelah mengubah baris <code>cd</code> ke folder berisi <code>data_dummy_psn_sempls.csv</code>. Skrip menjalankan CFA awal 27 item dan CFA akhir tanpa PM4 dengan perintah <code>sem</code>, lalu menampilkan indeks fit (<code>estat gof</code>), loading terstandar beserta keputusan item, CR, AVE, Fornell–Larcker, dan HTMT. Kunci jawaban tercantum di akhir skrip.</p>
+<div class="highlight"><pre><span></span><code>sem (PK <span class="o">-&gt;</span> pk1 pk2 pk3 pk4) (PS <span class="o">-&gt;</span> ps1 ps2 ps3 ps4) (PM <span class="o">-&gt;</span> pm1 pm2 pm3) <span class="cs">///</span>
+    (PH <span class="o">-&gt;</span> ph1 ph2 ph3 ph4) (EF <span class="o">-&gt;</span> ef1 ef2 ef3 ef4) (NI <span class="o">-&gt;</span> ni1 ni2 ni3)  <span class="cs">///</span>
+    (PR <span class="o">-&gt;</span> pr1 pr2 pr3 pr4), method(ml) standardized
+<span class="k">estat</span> gof, stats(all)
+</code></pre></div>
+<p>Di Stata, nama berawalan huruf kapital (PK) dibaca sebagai variabel laten dan nama berawalan huruf kecil (pk1) sebagai variabel teramati.</p>
 <p>Kunci Latihan 1:</p>
 <ul>
 <li>Estimasi awal: loading PM4 = 0,385; AVE PM = 0,553. PM4 dihapus; AVE PM naik menjadi 0,692.</li>
 <li>Model akhir PLS-SEM: Tabel 6.1 dan 6.2.</li>
-<li>CFA CB-SEM (ML, 26 item tanpa PM4): χ² = 298,6; df = 278; χ²/df = 1,07; CFI = 0,994; TLI = 0,993; RMSEA = 0,016; SRMR = 0,035. Loading terstandar 0,507 (PR4) sampai 0,835 (NI1). Angka dari SmartPLS dapat sedikit berbeda bergantung pada varian estimator ML.</li>
+<li>CFA CB-SEM (ML, 26 item tanpa PM4): χ² = 298,6; df = 278; χ²/df = 1,07; CFI = 0,994; TLI = 0,993; RMSEA = 0,016; SRMR = 0,035. Loading terstandar 0,507 (PR4) sampai 0,835 (NI1). Angka dari SmartPLS atau Stata dapat sedikit berbeda bergantung pada varian estimator ML. AVE CFA: PK 0,534; PS 0,602; PM 0,540; PH 0,517; EF 0,593; NI 0,665; PR 0,492 (CR PR = 0,790).</li>
 <li>Catatan diskusi: fit CFA yang sangat baik merupakan konsekuensi data simulasi yang dibangkitkan dari model yang benar. Pada data lapangan, fit seperti ini jarang dijumpai.</li>
 </ul>
 <h3 id="74-latihan-2-sem-pls-standar">7.4 Latihan 2: SEM-PLS standar<a class="headerlink" href="#74-latihan-2-sem-pls-standar" title="Permanent link">&para;</a></h3>
